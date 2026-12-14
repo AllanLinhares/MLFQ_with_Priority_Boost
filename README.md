@@ -60,3 +60,20 @@ Boost Medio (S=12)            2.40     17.80     12.60       12 tk      24      
 Boost Espacado (S=18)         0.60     17.40     12.20       14 tk      23        2
 ======================================================================================
 ```
+
+## Legenda de Siglas e Métricas
+
+| Sigla | Significado |
+| :--- | :--- |
+| **`MLFQ`** | *Multi-Level Feedback Queue* (Escalonamento Multi-Fila com Feedback). |
+| **`Q0`, `Q1`, `Q2`** | Filas de prioridade (`Q0` = alta, `Q1` = média, `Q2` = baixa). |
+| **`S`** | Intervalo do *Priority Boost* em *ticks* (`S = 0` = desativado). |
+| **`tk`** | *Ticks* (unidade discreta de tempo que abstrai interrupções do temporizador). |
+| **`Burst`** | Tempo total de CPU necessário para o processo finalizar. |
+| **`Resp.Med`** | Tempo Médio de Resposta (`inicio - chegada`): espera até a 1ª execução. |
+| **`Turn.Med`** | *Turnaround* Médio (`fim - chegada`): tempo total do processo no sistema. |
+| **`Esp.Med`** | Tempo Médio de Espera (`Turnaround - Burst`): tempo total pronto aguardando CPU. |
+| **`MaxParado`** | Maior sequência contínua de *ticks* pronto sem CPU (indicador de *starvation*). |
+| **`CtxSw`** | *Context Switches*: número de trocas de contexto realizadas pela CPU. |
+| **`Boosts`** | Quantidade total de *Priority Boosts* disparados na simulação. |
+
