@@ -1,6 +1,5 @@
 # ==============================================================================
-# Simulador Didático de MLFQ (Multi-Level Feedback Queue) com Priority Boost
-# Visualização ao vivo 100% no TERMINAL — Python puro (apenas os e time).
+# Simulador de MLFQ (Multi-Level Feedback Queue) com Priority Boost
 # ==============================================================================
 
 import os
